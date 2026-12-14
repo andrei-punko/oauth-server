@@ -1,11 +1,11 @@
-# Spring Boot with REST API secured by JSON Web Token (JWT)
+# Spring Boot OAuth2 authorization server with JWT access tokens
 
 ![Java CI with Gradle](https://github.com/andrei-punko/oauth-server/workflows/Java%20CI%20with%20Gradle/badge.svg)
 [![Coverage](.github/badges/jacoco.svg)](https://github.com/andrei-punko/oauth-server/actions/workflows/gradle.yml)
 
 ## Prerequisites
 
-- Maven 3
+- Gradle (wrapper ./gradlew is included)
 - JDK 21
 
 Use https://jwt.io to decode your generated token  
