@@ -41,6 +41,5 @@ jobs:
             cat build/oauth-ott.log build/oauth-mvpd.log
             exit 1
           fi
-          chmod +x func-test/gradlew
-          cd func-test
+            cd func-test
           ./gradlew test --console=plain
